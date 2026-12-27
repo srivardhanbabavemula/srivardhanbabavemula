@@ -1,6 +1,6 @@
 # Engineering projects
 
-Browse the engineering projects by category. Each project page has its own demo and walkthroughs.
+Browse projects by category. Project links open their full source folders or repositories. Private projects require GitHub access.
 
 | Category | Projects |
 | --- | --- |
@@ -9,6 +9,9 @@ Browse the engineering projects by category. Each project page has its own demo 
 | [Data Engineering and Streaming](https://github.com/srivardhanbabavemula/project-demo-index/tree/main/categories/data-engineering) | 11 |
 | [Business Intelligence and Analytics](https://github.com/srivardhanbabavemula/project-demo-index/tree/main/categories/analytics) | 9 |
 | [Software Platforms and Cloud Operations](https://github.com/srivardhanbabavemula/project-demo-index/tree/main/categories/software-platforms) | 7 |
+| [Websites and University Projects](https://github.com/srivardhanbabavemula/project-demo-index/tree/main/categories/websites-and-university-projects) | 6 |
+| [Career Tools and Workspaces](https://github.com/srivardhanbabavemula/project-demo-index/tree/main/categories/career-tools-and-workspaces) | 8 |
+| [Learning and Reference](https://github.com/srivardhanbabavemula/project-demo-index/tree/main/categories/learning-and-reference) | 4 |
 
 ## Source collections
 
